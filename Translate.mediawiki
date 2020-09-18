@@ -1,7 +1,7 @@
 = How-to translate Privatezilla =
 
 == Download source code ==
-Download the latest version of the Privatezilla [https://github.com/builtbybel/privatezilla/releases source code]
+Download the latest version of the Privatezilla [https://github.com/builtbybel/privatezilla/archive/master.zip source code]
 
 '''No reason to panic!''' The translation does not require any programming skills but is necessary to extract the translation resources and strings.
 
