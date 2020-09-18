@@ -7,7 +7,7 @@ Download the latest version of the Privatezilla [https://github.com/builtbybel/p
 
 == Download translation tool ==
 No we need to download a Resource translation tool. 
-I recommend the open source tool [https://github.com/HakanL/resxtranslator/releases Resource Translator Tool] tool.
+I recommend the open source [https://github.com/HakanL/resxtranslator/releases Resource Translator Tool].
 
 '''This is a tool for non-developers to quickly translate resource files (resx) in .NET projects to multiple languages in parallel. '''
 
