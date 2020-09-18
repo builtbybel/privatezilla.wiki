@@ -1,0 +1,31 @@
+= How-to translate Privatezilla =
+
+== Download source code ==
+Download the latest version of the Privatezilla [https://github.com/builtbybel/privatezilla/releases source code]
+
+'''No reason to panic!''' The translation does not require any programming skills but is necessary to extract the translation resources and strings.
+
+== Download translation tool ==
+No we need to download the [https://github.com/HakanL/resxtranslator/releasesResx Resource Translator Tool]
+
+'''This is a tool for non-developers to quickly translate resource files (resx) in .NET projects to multiple languages in parallel. '''
+
+== Usage guidelines of translation tool ==
+
+Launch the <code>ResxTranslator.exe</code>, go to the <code>File/Open</code> directory options and '''browse to the Privatezilla source code''' (basically where the SLN file is located). The tool will now iterate thru all sub folders and look for resx files. (Note that it's not using the SLN or project files, it's just looking for files with file extension resx).
+
+The left panel will now show a tree view of all found resources. You open a resource by double clicking the tree node. You will then see all resource strings in that file in the right part of the screen.
+
+::[[https://github.com/builtbybel/privatezilla/blob/master/assets/translation_screen.png|none|frame|Translating Privatezilla with ResxTranslator]]
+
+Once you have translated all strings, go to <code>File</code> and <code>Export all resources</code> (also add a language code, e.g. for the German language <code>de</code> should be used)
+
+== Upload translation file ==
+
+You can send me the exported file by opening a new GitHub [https://github.com/builtbybel/privatezilla/issues/new/choose Issue] or via a new [https://github.com/builtbybel/privatezilla/pulls Pull request] 
+
+Experienced users can of course import the file into the source code by themselves. Then you need to recompile Privatezilla to create the language resource.
+
+Localization is only supported by Privatezilla version 0.31 and higher!
+
+
