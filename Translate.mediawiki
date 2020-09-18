@@ -1,7 +1,7 @@
 = How-to translate Privatezilla =
 
 == Download source code ==
-Download the latest version of the Privatezilla [https://github.com/builtbybel/privatezilla/archive/master.zip source code]
+Download the latest version of the Privatezilla [https://github.com/builtbybel/privatezilla/archive/master.zip source code].
 
 '''No reason to panic!''' The translation does not require any programming skills but is necessary to extract the translation resources and strings.
 
@@ -19,14 +19,14 @@ The left panel will now show a tree view of all found resources. You open a reso
 
 ::[[https://github.com/builtbybel/privatezilla/blob/master/assets/translation_screen.png|none|frame|Translating Privatezilla with ResxTranslator]]
 
-Once you have translated all strings, go to <code>File</code> and <code>Export all resources</code>. Please add also a language code, e.g. for the German language <code>de</code> should be used
+Once you have translated all strings, go to <code>File</code> and <code>Export all resources</code>. Please add also a language code, e.g. for the German language <code>de</code> should be used.
 
 <br>
 '''As a thank you, you can leave your translation credits (name, website, mail, about you etc.) in string <code>infoApp</code>.'''
 
 == Upload translation file ==
 
-You can send me the exported file by opening a new GitHub [https://github.com/builtbybel/privatezilla/issues/new/choose Issue] or via a new [https://github.com/builtbybel/privatezilla/pulls Pull request] 
+You can send me the exported file by opening a new GitHub [https://github.com/builtbybel/privatezilla/issues/new/choose Issue] or via a new [https://github.com/builtbybel/privatezilla/pulls Pull request].
 
 Experienced users can of course import the file into the source code by themselves. Then you need to recompile Privatezilla to create the language resource.
 
