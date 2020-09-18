@@ -19,8 +19,7 @@ The left panel will now show a tree view of all found resources. You open a reso
 
 ::[[https://github.com/builtbybel/privatezilla/blob/master/assets/translation_screen.png|none|frame|Translating Privatezilla with ResxTranslator]]
 
-Once you have translated all strings, go to <code>File</code> and <code>Export all resources</code> (also add a language code, e.g. for the German language <code>de</code> should be used)
-
+Once you have translated all strings, go to <code>File</code> and <code>Export all resources</code>. Please add also a language code, e.g. for the German language <code>de</code> should be used
 
 As a thank you you can leave your translation credits (name, website, mail, about you etc.) in string <code>infoApp</code>
 
