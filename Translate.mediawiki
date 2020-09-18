@@ -26,6 +26,6 @@ You can send me the exported file by opening a new GitHub [https://github.com/bu
 
 Experienced users can of course import the file into the source code by themselves. Then you need to recompile Privatezilla to create the language resource.
 
-Localization is only supported by Privatezilla version 0.31 and higher!
+'''Localization is only supported by Privatezilla version 0.31 and higher!'''
 
 
