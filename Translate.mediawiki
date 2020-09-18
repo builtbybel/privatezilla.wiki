@@ -12,7 +12,7 @@ No we need to download the [https://github.com/HakanL/resxtranslator/releases Re
 
 == Usage guidelines of translation tool ==
 
-Launch the <code>ResxTranslator.exe</code>, go to the <code>File/Open</code> directory options and '''browse to the Privatezilla src folder''' (basically where the SLN file is located). The tool will now iterate thru all sub folders and look for resx files. (Note that it's not using the SLN or project files, it's just looking for files with file extension resx).
+Launch the <code>ResxTranslator.exe</code>, go to the <code>File/Open</code> directory options and browse to the Privatezilla '''src''' folder (basically where the SLN file is located). The tool will now iterate thru all sub folders and look for resx files. (Note that it's not using the SLN or project files, it's just looking for files with file extension resx).
 
 The left panel will now show a tree view of all found resources. You open a resource by double clicking the tree node. You will then see all resource strings in that file in the right part of the screen.
 
