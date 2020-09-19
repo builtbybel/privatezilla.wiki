@@ -11,6 +11,8 @@ I recommend the open source [https://github.com/HakanL/resxtranslator/releases R
 
 '''This is a tool for non-developers to quickly translate resource files (resx) in .NET projects to multiple languages in parallel. '''
 
+You could also use a Localization Management Platform such as [https://crowdin.com/project/privatezilla-traduccin Crowdin] for the translation. The translation is provided in .XML format and the <code>Resources.resx</code> file must be translated.
+
 == Usage guidelines of translation tool ==
 
 Launch the <code>ResxTranslator.exe</code>, go to the <code>File/Open</code> directory options and browse to the Privatezilla '''src''' folder (basically where the SLN file is located). The tool will now iterate thru all sub folders and look for resx files. (Note that it's not using the SLN or project files, it's just looking for files with file extension resx).
@@ -22,7 +24,7 @@ The left panel will now show a tree view of all found resources. You open a reso
 Once you have translated all strings, go to <code>File</code> and <code>Export all resources</code>. Please add also a language code, e.g. for the German language <code>de</code> should be used.
 
 <br>
-'''As a thank you, you can leave your translation credits (name, website, mail, about you etc.) in string <code>infoApp</code>.'''
+'''You can put some translation credits (name, website, mail, about you etc.) in string <code>infoApp</code>.'''
 
 == Upload translation file ==
 
