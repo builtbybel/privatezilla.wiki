@@ -11,7 +11,7 @@ I recommend the open source [https://github.com/HakanL/resxtranslator/releases R
 
 '''This is a tool for non-developers to quickly translate resource files (resx) in .NET projects to multiple languages in parallel. '''
 
-''You could also use a Localization Management Platform such as [https://crowdin.com/project/privatezilla-traduccin Crowdin] for the translation. The translation is provided in .XML format and the <code>Resources.resx</code> file must be translated.''
+''You could also use a Localization Management Platform such as [https://crowdin.com/project/privatezilla-traduccin Crowdin] for the translation. The translation is provided in .XML format and the <code>Resources.resx</code> file must be translated. In this case, you don't need the whole source code and only the @https://github.com/builtbybel/privatezilla/blob/master/src/Privatezilla/Properties/Resources.resx Resources.resx] .XML-file''
 
 == Usage guidelines of translation tool ==
 
