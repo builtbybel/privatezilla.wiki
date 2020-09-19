@@ -43,7 +43,7 @@ The string to be used is determined in this priority order:
 # From language-specific resource like strings.fr.resx
 # From default strings.resx
 
-After compiling and generating the resources file, e.g. <code>de</code> a new folder with the name of the language resource is generated in the bin directory of Privatezilla,
+After compiling and generating the resources file, e.g. <code>de</code> a new folder with the name of the language resource is generated in the bin directory of Privatezilla.
 
 <br>
 '''Localization is only supported by Privatezilla version 0.40 and higher!'''
