@@ -30,6 +30,8 @@ Once you have translated all strings, go to <code>File</code> and <code>Export a
 
 You can send me the exported file by opening a new GitHub [https://github.com/builtbybel/privatezilla/issues/new/choose Issue] or via a new [https://github.com/builtbybel/privatezilla/pulls Pull request].
 
+== Compiling the language resources (Advanced) ==
+
 Experienced users can of course import the <code>Resources.resx</code> file into the source code by themselves. You will need to recompile Privatezilla to create the language resource.
 
 What resource is used depends on Thread.CurrentThread.CurrentUICulture. It is set depending on Windows UI language setting.
