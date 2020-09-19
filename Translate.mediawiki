@@ -32,6 +32,17 @@ You can send me the exported file by opening a new GitHub [https://github.com/bu
 
 Experienced users can of course import the <code>Resources.resx</code> file into the source code by themselves. You will need to recompile Privatezilla to create the language resource.
 
+What resource is used depends on Thread.CurrentThread.CurrentUICulture. It is set depending on Windows UI language setting.
+You can add country-specific resources like strings.de.resx or strings.fr-Fr.resx.
+
+The string to be used is determined in this priority order:
+
+# From country-specific resource like strings.fr-Fr.resx
+# From language-specific resource like strings.fr.resx
+# From default strings.resx
+
+After compiling and generating the resources file, e.g. <code>de</code> a new folder with the name of the language resource is generated in the bin directory of Privatezilla,
+
 '''Localization is only supported by Privatezilla version 0.40 and higher!'''
 
 
